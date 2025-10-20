@@ -1,0 +1,40 @@
+{
+  "name": "the-ties",
+  "version": "1.0.0",
+  "description": "A platonic friendship app designed to help adults make real, local connections through safe, structured group hangouts.",
+  "scripts": {
+    "postinstall": "npm run install:backend && npm run install:mobile",
+    "install:backend": "cd backend && npm install",
+    "install:mobile": "cd mobile && npm install",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:mobile\"",
+    "start:backend": "cd backend && npm run dev",
+    "start:mobile": "cd mobile && npm start",
+    "test": "concurrently \"npm run test:backend\" \"npm run test:mobile\"",
+    "test:backend": "cd backend && npm test",
+    "test:mobile": "cd mobile && npm test",
+    "lint": "concurrently \"npm run lint:backend\" \"npm run lint:mobile\"",
+    "lint:backend": "cd backend && npm run lint",
+    "lint:mobile": "cd mobile && npm run lint",
+    "build": "concurrently \"npm run build:backend\" \"npm run build:mobile\"",
+    "build:backend": "cd backend && npm run build",
+    "build:mobile": "cd mobile && npm run build",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:mobile\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:mobile": "cd mobile && npm start"
+  },
+  "keywords": [
+    "friendship",
+    "social",
+    "react-native",
+    "nodejs",
+    "express"
+  ],
+  "author": "The Ties Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
