@@ -45,7 +45,9 @@ services:
 
   # Backend API
   backend:
-    image: ghcr.io/your-org/theties:latest  # Update with your actual registry
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
     container_name: theties-backend-prod
     environment:
       NODE_ENV: production
@@ -72,8 +74,6 @@ services:
           memory: 1G
         reservations:
           memory: 512M
-    volumes:
-      - ./backend/database/migrations:/docker-entrypoint-initdb.d
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:3002/health"]
       interval: 30s

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "373829440794",
+    "project_id": "theties-dd4d0",
+    "storage_bucket": "theties-dd4d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373829440794:android:554e70d5cdc83670f708a3",
+        "android_client_info": {
+          "package_name": "com.theties.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "373829440794-1m6a3djt5pt7fcjhfem0aa244pjcato2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCX2m3ZBcqBiO1iZvp-JW9MniK90ckYvHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "373829440794-1m6a3djt5pt7fcjhfem0aa244pjcato2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
