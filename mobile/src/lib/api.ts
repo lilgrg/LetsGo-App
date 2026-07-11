@@ -5,7 +5,7 @@ import { getAuthToken, getRefreshToken, setAuthToken, setRefreshToken, clearToke
 
 const isProduction = process.env.NODE_ENV === 'production';
 let baseURL = isProduction
-  ? 'https://api.theties.com/api/v1'
+  ? 'https://api.theties.app/api/v1'
   : 'http://localhost:3002/api/v1';
 
 // Resolve the computer’s IP for API calls on physical devices or emulators (only in development)
